@@ -1,5 +1,5 @@
 {
- "version": "v9",
+ "version": "v10",
  "files": [
   {
    "name": "_framework/Basic.Reference.Assemblies.Net100.h678lk7q9v.wasm",
@@ -42,9 +42,9 @@
    "sha256": "baeae5589326de8f4a21ab467c1774d0c98008f277e6244721df16901f609a04"
   },
   {
-   "name": "_framework/Runner.ggnz7jim3d.wasm",
-   "size": 210709,
-   "sha256": "806b7901257b7289de3bfc533854aefe00eae7ce64102816a79d29af5498a52d"
+   "name": "_framework/Runner.45mne5yvc2.wasm",
+   "size": 235285,
+   "sha256": "d8b1baf06fcb58044eaa6c4ce2a763567089ef117b6f7c3c86f47003765b9714"
   },
   {
    "name": "_framework/System.AppContext.2dp0f0ejq7.wasm",
@@ -874,7 +874,7 @@
   {
    "name": "_framework/dotnet.js",
    "size": 81011,
-   "sha256": "667e40c677e4139b73277d8299d5ae98670a1347331379769668be82ba5ee2b3"
+   "sha256": "8608172ad0f4c8b7716ba27467521746aac6ecc9af37f417d38569462b10374d"
   },
   {
    "name": "_framework/dotnet.native.3bptkeu1pi.wasm",
